@@ -1,4 +1,4 @@
-FROM harbor.gfbim.cn/docker.io/library/eclipse-temurin:8-jdk
+FROM harbor.gfbim.cn/library/eclipse-temurin:8-jdk
 LABEL maintainer=leifengyang
 
 
